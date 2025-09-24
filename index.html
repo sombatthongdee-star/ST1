@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hello</title>
+    <style>
+        /* Background and font */
+        body {
+            background: linear-gradient(135deg, #1f0057, #5b0060, #a10075, #ff0080);
+            font-family: 'Press Start 2P', cursive, Arial, sans-serif;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+            margin: 0;
+        }
+
+        /* Neon glow effect */
+        h1 {
+            font-size: 2.5rem;
+            text-shadow:
+                0 0 5px #ff0080,
+                0 0 10px #ff0080,
+                0 0 20px #ff0080,
+                0 0 40px #ff0080;
+            margin-bottom: 20px;
+        }
+
+        p {
+            font-size: 1rem;
+            color: #fff;
+            text-shadow:
+                0 0 2px #00fff7,
+                0 0 5px #00fff7;
+            margin: 6px 0;
+        }
+
+        /* Image container */
+        div {
+            display: inline-block;
+            border: 3px solid #ff0080;
+            padding: 5px;
+            border-radius: 15px;
+            box-shadow:
+                0 0 10px #ff0080,
+                0 0 20px #ff0080 inset;
+            margin-bottom: 30px;
+            transition: transform 0.3s ease;
+            background: #2c003e;
+        }
+
+        div:hover {
+            transform: scale(1.05);
+            box-shadow:
+                0 0 15px #ff00cc,
+                0 0 30px #ff00cc inset;
+        }
+
+        img {
+            border-radius: 10px;
+            display: block;
+            width: 200px;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        /* Container for the entire profile - optional for layout */
+        .profile-container {
+            max-width: 320px;
+            margin: 0 auto;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.6);
+            border-radius: 20px;
+            box-shadow:
+                0 0 30px #ff0080,
+                0 0 40px #ff0080 inset;
+        }
+
+        /* Email and other info style */
+        .info {
+            margin-top: 15px;
+        }
+
+        /* Add arcade style blinking cursor on email */
+        .email::after {
+            content: '|';
+            animation: blink 1s infinite;
+            margin-left: 5px;
+            color: #ff0080;
+        }
+
+        @keyframes blink {
+            0%, 50% {
+                opacity: 1;
+            }
+            50.01%, 100% {
+                opacity: 0;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+</head>
+<body>
+    <div class="profile-container">
+        <div>
+            <img src="ty1.jpg" alt="Sombat" />
+        </div>
+        <h1>My Name Sombat Thongdee</h1>
+        <div class="info">
+            <p class="email">E-mail: sombatthongdee@gmail.com</p>
+            <p>Department: Computer</p>
+            <p>School: Bat Hua Nontan School</p>
+        </div>
+    </div>
+</body>
+</html>
+html> <head> <title>Hello</title> </head> <body> <div><img src="DS.jpeg" alt="Dechar" width="200" height="300"</div> <h1>My Name Dechar Sungkhamanee</h1> <p>E-mail : dechars08@gmail.com</p> <p>Department : Computer </p> <p>School : Thammajareeniwas school</p> </body> </html>
+<head>
+  <title>Hello</title>
+  <style>
+    /* General body styling */
+    body {
+      background: linear-gradient(135deg, #f9f3d2, #c8a2c8, #f06d06);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    /* Container for profile */
+    div.profile-container {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0 8px 20px rgba(240, 109, 6, 0.4);
+      padding: 30px;
+      max-width: 320px;
+      text-align: center;
+      border: 5px solid #f06d06;
+      transition: transform 0.3s ease;
+    }
+
+    div.profile-container:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 30px rgba(240, 109, 6, 0.7);
+    }
+
+    /* Image styling */
+    img {
+      border-radius: 20px;
+      border: 3px solid #c8a2c8;
+      width: 200px;
+      height: 300px;
+      object-fit: cover;
+      box-shadow: 0 4px 10px rgba(200, 162, 200, 0.6);
+      margin-bottom: 20px;
+    }
+
+    /* Headline */
+    h1 {
+      font-size: 1.8rem;
+      color: #f06d06;
+      margin-bottom: 10px;
+      font-weight: 700;
+      text-shadow: 2px 2px 4px #c8a2c8;
+    }
+
+    /* Paragraphs */
+    p {
+      font-size: 1.1rem;
+      color: #5a3e5b;
+      margin: 6px 0;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    /* Email styling with hover effect */
+    p.email {
+      color: #f06d06;
+      font-weight: 700;
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    p.email:hover {
+      color: #c84b00;
+      text-decoration: underline;
+    }
+  </style>
+</head>
